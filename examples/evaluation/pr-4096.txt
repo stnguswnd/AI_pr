@@ -1,0 +1,21 @@
+--- 변경 요약 ---
+- greet(name) 함수 추가
+- 입력 공백 제거 및 빈 이름에 대해 ValueError 발생
+
+--- PR Title ---
+feat: 공백 정리 및 빈 이름 검증 인사 함수 추가
+
+--- PR Body ---
+## Why
+- 공백을 정리하고 빈 이름을 거부하는 인사 함수가 필요함
+- 변경은 staged 상태로 인덱스에 추가되어 있으나 아직 커밋되지 않음
+
+## What
+- greeting.py: greet(name: str) 함수 추가 — 입력을 strip()으로 정리하고, 빈값이면 ValueError("이름을 입력하세요") 발생
+- sample.txt: contact 필드에 플레이스홀더(contact = "[REDACTED]") 파일 추가
+
+## How to Test
+- Python에서 모듈을 임포트하고 다음을 확인: 정상 이름 -> '안녕하세요, 이름!' 반환
+- 앞/뒤 공백 있는 이름 -> 공백 제거되어 동일한 결과, 빈 문자열 또는 공백만인 입력 -> ValueError 발생 확인 (작성자가 로컬에서 assert로 검사했다고 보고했으나 PR에서 직접 검증 권장)
+
+----------------------

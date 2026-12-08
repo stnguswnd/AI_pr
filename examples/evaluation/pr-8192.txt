@@ -1,0 +1,21 @@
+--- 변경 요약 ---
+- greeting.py 추가: 입력 앞뒤 공백 제거하고 빈 이름은 거부
+- sample.txt 추가: contact 필드에 마스킹된 값 포함
+
+--- PR Title ---
+feat(greet): 인사 함수 추가 — 공백 제거 및 빈 이름 검증
+
+--- PR Body ---
+## Why
+- 공백을 정리하고 빈 이름을 거부하는 인사 함수가 필요함
+
+## What
+- greet(name: str) 함수 추가: name.strip()로 앞뒤 공백 제거, 빈 문자열이면 ValueError 발생
+- sample.txt 추가: contact 변수에 마스킹된(또는 대체된) 값 저장
+
+## How to Test
+- Python에서 greet('홍길동') 호출 시 "안녕하세요, 홍길동!" 출력 확인
+- greet(' 홍길동 ') 호출로 앞뒤 공백이 제거되는지 확인
+- greet('') 또는 공백만인 입력 호출 시 ValueError가 발생하는지 로컬에서 확인(테스트 미실행)
+
+----------------------

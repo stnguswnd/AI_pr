@@ -1,0 +1,11 @@
+--- 변경 요약 ---
+- greeting.py에 greet 함수 추가
+- 이름 앞뒤 공백 제거 및 빈 이름에 대해 ValueError 발생
+- sample.txt에 contact 플레이스홀더 추가
+
+--- Commit Message ---
+feat(greeting): 이름 공백 정리 및 빈 이름 검사 추가
+
+- greet(name: str) 함수 추가: 입력값을 strip()으로 정리하고, 비어 있는 경우 ValueError("이름을 입력하세요")를 발생시킵니다. 정상 입력은 f"안녕하세요, {name}!" 형태로 반환합니다.
+- 테스트 미실행: 제공된 assert 기반 확인은 여기서 실행되지 않았습니다. 로컬에서 검증하려면 예: python -c "from greeting import greet; assert greet('Joe')=='안녕하세요, Joe!'; assert greet(' 홍길동 ')=='안녕하세요, 홍길동!'; print('ok')" 를 실행하세요. 변경 사항은 현재 staged에 추가되어 있습니다.
+----------------------
